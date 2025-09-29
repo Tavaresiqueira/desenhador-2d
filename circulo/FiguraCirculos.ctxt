@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=FiguraCirculos
+comment0.text=\r\n\ Desenhar\ figuras\ com\ circulo.\r\n\ \r\n\ @author\ Julio\ Arakaki\r\n\ @version\ 27/08/2021\r\n
+comment1.params=g\ xc\ yc\ raio\ nome\ esp\ cor
+comment1.target=void\ desenharCirculo(java.awt.Graphics,\ int,\ int,\ int,\ java.lang.String,\ int,\ java.awt.Color)
+comment1.text=\r\n\ Desenha\ circulo\ utilizando\ equacoes\ parametricas\r\n\ \r\n\ @param\ g\ Biblioteca\ gr\u00E1fica\r\n\ @param\ xc\ coordenada\ x\ do\ centro\r\n\ @param\ yc\ coordenada\ y\ do\ centro\r\n\ @param\ raio\ raio\ do\ circulo\r\n\ @param\ nome\ nome\ do\ circulo\r\n\ @param\ esp\ espessura\ da\ borda\r\n\ @param\ cor\ cor\ do\ circulo\r\n
+comment2.params=g\ qtde\ esp
+comment2.target=void\ desenharCirculos(java.awt.Graphics,\ int,\ int)
+comment2.text=\r\n\ Desenha\ varios\ circulos\r\n\ \r\n\ @param\ g\ Biblioteca\ gr\u00E1fica\r\n\ @param\ qtde\ quantidade\ de\ circulos\r\n\ @param\ esp\ espessura\ da\ borda\ do\ circulo\r\n
+numComments=3
