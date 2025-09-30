@@ -2,13 +2,6 @@
 
 Este é um projeto de uma aplicação de desenho vetorial simples, similar ao Microsoft Paint, desenvolvida em Java com a biblioteca gráfica Swing. O programa permite ao usuário desenhar primitivas gráficas como pontos, retas, círculos, retângulos e triângulos em uma tela, com a capacidade de salvar e carregar os desenhos em formato JSON.
 
-## ✨ Screenshot
-
-*É altamente recomendável que você tire um screenshot do seu programa em execução e substitua o link abaixo.*
-
-![Screenshot do Desenhador 2D](https://i.imgur.com/your-screenshot-url.png) 
-*(Substitua este link por uma imagem do seu projeto!)*
-
 ---
 
 ## 🚀 Funcionalidades Principais
